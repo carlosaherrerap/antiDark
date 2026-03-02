@@ -3,6 +3,8 @@ import pandas as pd
 import psycopg2
 from fastapi import FastAPI, UploadFile, File
 
+import utils.transport
+import utils.session
 app = FastAPI()
 
 DATABASE_URL = os.getenv("DATABASE_URL", "")
